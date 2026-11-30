@@ -1,16 +1,66 @@
-## Hi there 👋
 
-<!--
-**fernandoluzia/fernandoluzia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# FERNANDO LUZIA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`D E V E L O P E R  I N  T R A I N I N G`
+
+**DARK UNIVERSE — INTO THE UNKNOWN**
+
+*Explorando o universo da tecnologia, uma linha de código por vez.*
+
+</div>
+
+---
+
+## 01 // THE EXPLORER
+
+```javascript
+const fernando = {
+    nome: "Fernando Luzia",
+    localizacao: "São Paulo, Brasil",
+    perfil: "Estudante de Sistemas para Internet",
+    semestre: 2,
+    estudando: [
+        "Desenvolvimento Web",
+        "JavaScript",
+        "Node.js",
+        "Banco de Dados"
+    ],
+    objetivo: "Evoluir através da prática"
+};
+```
+
+---
+
+## 02 // TECH STACK
+
+Tecnologias e ferramentas que estou aprendendo e utilizando.
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mysql,git,github,figma,vscode,wordpress&theme=dark" />
+
+</div>
+
+---
+
+## 03 // ACTIVE MISSIONS
+
+### NEXO Saúde
+
+Projeto acadêmico de um sistema de gestão para clínicas e consultórios.
+
+**Status:** Em desenvolvimento
+
+[Explorar repositório](https://github.com/fernandoluzia/nexo-saude-api)
+
+---
+
+<div align="center">
+
+`SYSTEM ONLINE // LEARNING IN PROGRESS`
+
+*The journey has just begun.*
+
+</div>
