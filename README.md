@@ -1,13 +1,7 @@
 
 <div align="center">
 
-# FERNANDO LUZIA
-
-`D E V E L O P E R  I N  T R A I N I N G`
-
-**DARK UNIVERSE — INTO THE UNKNOWN**
-
-*Explorando o universo da tecnologia, uma linha de código por vez.*
+<img src="./Adicionando%20banner%20Dark%20Universe.png" width="100%" alt="Fernando Luzia - Dark Universe">
 
 </div>
 
