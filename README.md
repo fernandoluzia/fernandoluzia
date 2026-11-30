@@ -3,7 +3,7 @@
   <img src="./Adicionando%20banner%20Dark%20Universe.png" width="100%" alt="Dark Universe">
 </div>
 
----
+<img src="./baixados.svg" width="100%">
 
 ## 01 // THE EXPLORER
 
@@ -23,7 +23,7 @@ const fernando = {
 
 <br clear="all">
 
----
+<img src="./baixados.svg" width="100%">
 
 ## 02 // TECH STACK
 
@@ -33,7 +33,7 @@ Tecnologias e ferramentas que estou aprendendo e utilizando.
   <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mysql,git,github,figma,vscode,wordpress&theme=dark">
 </div>
 
----
+<img src="./baixados.svg" width="100%">
 
 ## 03 // ACTIVE MISSIONS
 
@@ -45,7 +45,7 @@ Projeto acadêmico de um sistema de gestão para clínicas e consultórios.
 
 [Explorar repositório](https://github.com/fernandoluzia/nexo-saude-api)
 
----
+<img src="./baixados.svg" width="100%">
 
 <div align="center">
 
