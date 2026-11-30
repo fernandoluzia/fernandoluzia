@@ -57,6 +57,22 @@ Desenvolvido durante minha formação em Sistemas para Internet, aplicando conhe
 
 <img src="./baixados.svg" width="100%">
 
+## 04 // MISSION CONTROL
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fernandoluzia&show_icons=true&hide_border=true&bg_color=0D1117&title_color=91B9DC&text_color=DCE3ED&icon_color=7189AB" alt="Estatísticas do GitHub">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandoluzia&layout=compact&hide_border=true&bg_color=0D1117&title_color=91B9DC&text_color=DCE3ED" alt="Linguagens mais utilizadas">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=fernandoluzia&hide_border=true&background=0D1117&ring=7189AB&fire=91B9DC&currStreakLabel=91B9DC&currStreakNum=DCE3ED&sideNums=DCE3ED&sideLabels=91B9DC&dates=7189AB" alt="Sequência de contribuições">
+
+</div>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fernandoluzia&bg_color=0D1117&color=91B9DC&line=7189AB&point=DCE3ED&area=true&hide_border=true" alt="Gráfico de atividade">
+
+<img src="./baixados.svg" width="100%">
+
 <div align="center">
 
 `SYSTEM ONLINE // LEARNING IN PROGRESS`
@@ -64,4 +80,5 @@ Desenvolvido durante minha formação em Sistemas para Internet, aplicando conhe
 *The journey has just begun.*
 
 </div>
+
 
