@@ -1,29 +1,27 @@
 
 <div align="center">
-
-<img src="./Adicionando%20banner%20Dark%20Universe.png" width="100%" alt="Fernando Luzia - Dark Universe">
-
+  <img src="./Adicionando%20banner%20Dark%20Universe.png" width="100%" alt="Dark Universe">
 </div>
 
 ---
 
 ## 01 // THE EXPLORER
 
+<img align="right" src="./planet.png" width="40%" alt="Deep Space">
+
 ```javascript
 const fernando = {
     nome: "Fernando Luzia",
-    localizacao: "São Paulo, Brasil",
-    perfil: "Estudante de Sistemas para Internet",
+    curso: "Sistemas para Internet",
     semestre: 2,
-    estudando: [
-        "Desenvolvimento Web",
-        "JavaScript",
-        "Node.js",
-        "Banco de Dados"
-    ],
+    localizacao: "São Paulo, Brasil",
+    status: "Desenvolvedor em formação",
+    foco: "Desenvolvimento Web",
     objetivo: "Evoluir através da prática"
 };
 ```
+
+<br clear="all">
 
 ---
 
@@ -32,9 +30,7 @@ const fernando = {
 Tecnologias e ferramentas que estou aprendendo e utilizando.
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mysql,git,github,figma,vscode,wordpress&theme=dark" />
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mysql,git,github,figma,vscode,wordpress&theme=dark">
 </div>
 
 ---
@@ -45,7 +41,7 @@ Tecnologias e ferramentas que estou aprendendo e utilizando.
 
 Projeto acadêmico de um sistema de gestão para clínicas e consultórios.
 
-**Status:** Em desenvolvimento
+`EM DESENVOLVIMENTO`
 
 [Explorar repositório](https://github.com/fernandoluzia/nexo-saude-api)
 
@@ -58,3 +54,4 @@ Projeto acadêmico de um sistema de gestão para clínicas e consultórios.
 *The journey has just begun.*
 
 </div>
+
